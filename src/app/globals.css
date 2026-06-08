@@ -1,0 +1,50 @@
+/* ============================================================
+   GLOBAL STYLES — src/app/globals.css
+   ============================================================
+   This file applies styles to the ENTIRE app.
+   Tailwind's three @tailwind lines load all of Tailwind's
+   built-in utility classes (like text-red-500, p-4, flex, etc.)
+   ============================================================ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom CSS variables — like a color palette you define once
+   and reuse everywhere. Change them here to retheme the whole app. */
+:root {
+  --brand-primary: #1a6358;
+  --brand-light: #e6f0ee;
+  --background: #f8f9fa;
+  --foreground: #111827;
+  --card: #ffffff;
+  --border: #e5e7eb;
+  --muted: #6b7280;
+}
+
+/* Apply smooth scrolling and a subtle background to everything */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar styling — thin and matching brand color */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brand-primary);
+}
